@@ -1,5 +1,5 @@
 name: Build Minecraft Java
-on: Fabric JAR
+on: 
   push:
   workflow_dispatch:
 
