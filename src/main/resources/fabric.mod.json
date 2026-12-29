@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pearl_catch",
+  "version": "${version}",
+  "name": "حركة بيرل كاتش (Pearl Catch)",
+  "description": "مود لماين كرافت جافا للكمبيوتر (Windows/PC) ينفذ حركة الإندر بيرل + الويند تشارج تلقائياً بسرعة فائقة حتى أثناء الطيران بالإليترا مع زر تفعيل داخل اللعبة.",
+  "authors": [
+    "Marwan"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.modforge.pearl_catch.PearlCatchClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
